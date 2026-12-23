@@ -1,24 +1,24 @@
 # Atlas
 
-**Site d'un cabinet de conseil en transformation IA.**
+**Website for an AI transformation consultancy.**
 
-[![Page d'accueil d'Atlas](docs/screenshot.png)](https://atlas-conseil.pages.dev)
+[![Atlas home page](docs/screenshot.png)](https://atlas-conseil.pages.dev)
 
-**[Voir le site en ligne](https://atlas-conseil.pages.dev)**
+**[View the live site](https://atlas-conseil.pages.dev)**
 
-Atlas présente une offre de conseil : stratégie, audit et conformité AI Act, automatisation et agents IA.
+Atlas presents a consulting offer: strategy, AI Act audit and compliance, automation and AI agents. The site is in French.
 
-## Ce que contient le projet
+## Features
 
-- Une page d'accueil animée et des pages par expertise
-- Un ensemble de pages statiques pour le référencement, par ville, secteur, fonction et cas d'usage
-- Sitemaps, redirections et en-têtes HTTP
+- An animated home page and a page for each area of expertise
+- A set of static SEO pages by city, industry, business function and use case
+- Sitemaps, redirects and HTTP headers
 
 ## Stack
 
-HTML · CSS · JavaScript, sans framework.
+HTML · CSS · JavaScript, no framework.
 
-## Lancer en local
+## Run locally
 
 ```bash
 git clone https://github.com/BaptisteLam/atlas-ai-consulting-website.git
